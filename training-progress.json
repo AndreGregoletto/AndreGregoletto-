@@ -5246,6 +5246,107 @@
       ]
     }
   ]
+},{
+  "id": "titio-douglas-2026-12-10-lower",
+  "pessoaId": "titio-douglas",
+  "data": "2026-12-10",
+  "titulo": "Lower",
+  "unidade": "kg",
+  "observacao": "",
+  "exercicios": [
+    {
+      "numero": 1,
+      "nome": "Leg Press",
+      "exercicioId": "leg-press",
+      "unidade": "kg",
+      "series": [
+        {
+          "peso": 70,
+          "repeticoes": 12,
+          "emoji": ""
+        },
+        {
+          "peso": 70,
+          "repeticoes": 12,
+          "emoji": ""
+        },
+        {
+          "peso": 75,
+          "repeticoes": 14,
+          "emoji": ""
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "nome": "Cadeira Flexora",
+      "exercicioId": "cadeira-flexora",
+      "unidade": "kg",
+      "series": [
+        {
+          "peso": 75,
+          "repeticoes": 12,
+          "emoji": ""
+        },
+        {
+          "peso": 75,
+          "repeticoes": 12,
+          "emoji": ""
+        },
+        {
+          "peso": 75,
+          "repeticoes": 12,
+          "emoji": ""
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "nome": "Cadeira Extensora",
+      "exercicioId": "cadeira-extensora",
+      "unidade": "kg",
+      "series": [
+        {
+          "peso": 75,
+          "repeticoes": 12,
+          "emoji": ""
+        },
+        {
+          "peso": 75,
+          "repeticoes": 12,
+          "emoji": ""
+        },
+        {
+          "peso": 75,
+          "repeticoes": 12,
+          "emoji": ""
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "nome": "Cadeira Adutora",
+      "exercicioId": "cadeira-adutora",
+      "unidade": "kg",
+      "series": [
+        {
+          "peso": 72,
+          "repeticoes": 14,
+          "emoji": ""
+        },
+        {
+          "peso": 79,
+          "repeticoes": 14,
+          "emoji": ""
+        },
+        {
+          "peso": 79,
+          "repeticoes": 14,
+          "emoji": ""
+        }
+      ]
+    }
+  ]
 }
   ]
 }
