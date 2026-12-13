@@ -415,6 +415,7 @@
     {
       "data": "2026-11-02",
       "pessoaId": "andre",
+      "idade": 28,
       "peso": 86,
       "peito": 6,
       "abdomem": 10,
@@ -428,12 +429,12 @@
         "coxa": 65,
         "braco": 38.5
       },
-      "observacao": "Peito 104",
-      "idade": 28
+      "observacao": "Peito 104"
     },
     {
       "data": "2026-11-02",
       "pessoaId": "felipe",
+      "idade": 13,
       "peso": 59.9,
       "peito": 4,
       "abdomem": 10,
@@ -447,12 +448,12 @@
         "coxa": 50.5,
         "braco": 24
       },
-      "observacao": "Peito 80",
-      "idade": 13
+      "observacao": "Peito 80"
     },
     {
       "data": "2026-11-02",
       "pessoaId": "dona-ines",
+      "idade": 75,
       "peso": 84.2,
       "tricipes": 16,
       "flanco": 26,
@@ -462,12 +463,12 @@
         "quadril": 121,
         "coxa": 57,
         "braco": 33
-      },
-      "idade": 75
+      }
     },
     {
       "data": "2026-11-02",
       "pessoaId": "tia-mah",
+      "idade": 44,
       "peso": 65.55,
       "tricipes": 22,
       "flanco": 20,
@@ -477,12 +478,12 @@
         "quadril": 66,
         "coxa": 50,
         "braco": 29.5
-      },
-      "idade": 44
+      }
     },
     {
       "data": "2026-11-02",
       "pessoaId": "titio-douglas",
+      "idade": 43,
       "peso": 70.05,
       "peito": 4,
       "abdomem": 18,
@@ -495,92 +496,89 @@
         "coxa": 52,
         "braco": 32
       },
-      "observacao": "Peito 90.5",
-      "idade": 43
+      "observacao": "Peito 90.5"
     },
-[
-  {
-    "data": "2026-12-13",
-    "pessoaId": "dona-ines",
-    "idade": 75,
-    "peso": 84,
-    "abdomem": 16,
-    "tricipes": 12,
-    "flanco": 26,
-    "coxa": 16,
-    "medidas": {
-      "cintura": 110,
-      "quadril": 123,
-      "coxa": 57.5,
-      "braco": 30
+    {
+      "data": "2026-12-13",
+      "pessoaId": "dona-ines",
+      "idade": 75,
+      "peso": 84,
+      "abdomem": 16,
+      "tricipes": 12,
+      "flanco": 26,
+      "coxa": 16,
+      "medidas": {
+        "cintura": 110,
+        "quadril": 123,
+        "coxa": 57.5,
+        "braco": 30
+      }
+    },
+    {
+      "data": "2026-12-13",
+      "pessoaId": "tia-mah",
+      "idade": 44,
+      "peso": 65.25,
+      "tricipes": 20,
+      "flanco": 18,
+      "coxa": 22,
+      "medidas": {
+        "cintura": 75,
+        "quadril": 100,
+        "coxa": 53,
+        "braco": 26
+      }
+    },
+    {
+      "data": "2026-12-13",
+      "pessoaId": "titio-douglas",
+      "idade": 43,
+      "peso": 68.7,
+      "peito": 8,
+      "abdomem": 20,
+      "tricipes": 4,
+      "coxa": 14,
+      "medidas": {
+        "peito": 95,
+        "cintura": 83.5,
+        "coxa": 58,
+        "braco": 32
+      },
+      "observacao": "Peito: 95"
+    },
+    {
+      "data": "2026-12-13",
+      "pessoaId": "felipe",
+      "idade": 13,
+      "peso": 58.9,
+      "peito": 8,
+      "abdomem": 9,
+      "tricipes": 9,
+      "coxa": 16,
+      "medidas": {
+        "peito": 80,
+        "cintura": 75,
+        "coxa": 50,
+        "braco": 22.5
+      },
+      "observacao": "Peito: 80"
+    },
+    {
+      "data": "2026-12-13",
+      "pessoaId": "andre",
+      "idade": 28,
+      "peso": 82.8,
+      "peito": 4,
+      "abdomem": 11,
+      "tricipes": 8,
+      "coxa": 10,
+      "medidas": {
+        "peito": 102,
+        "cintura": 78,
+        "coxa": 59,
+        "braco": 37
+      },
+      "observacao": "Peito: 102"
     }
-  },
-  {
-    "data": "2026-12-13",
-    "pessoaId": "tia-mah",
-    "idade": 44,
-    "peso": 65.25,
-    "tricipes": 20,
-    "flanco": 18,
-    "coxa": 22,
-    "medidas": {
-      "cintura": 75,
-      "quadril": 100,
-      "coxa": 53,
-      "braco": 26
-    }
-  },
-  {
-    "data": "2026-12-13",
-    "pessoaId": "titio-douglas",
-    "idade": 43,
-    "peso": 68.7,
-    "peito": 8,
-    "abdomem": 20,
-    "tricipes": 4,
-    "coxa": 14,
-    "medidas": {
-      "peito": 95,
-      "cintura": 83.5,
-      "coxa": 58,
-      "braco": 32
-    },
-    "observacao": "Peito: 95"
-  },
-  {
-    "data": "2026-12-13",
-    "pessoaId": "felipe",
-    "idade": 13,
-    "peso": 58.9,
-    "peito": 8,
-    "abdomem": 9,
-    "tricipes": 9,
-    "coxa": 16,
-    "medidas": {
-      "peito": 80,
-      "cintura": 75,
-      "coxa": 50,
-      "braco": 22.5
-    },
-    "observacao": "Peito: 80"
-  },
-  {
-    "data": "2026-12-13",
-    "pessoaId": "andre",
-    "idade": 28,
-    "peso": 82.8,
-    "peito": 4,
-    "abdomem": 11,
-    "tricipes": 8,
-    "coxa": 10,
-    "medidas": {
-      "peito": 102,
-      "cintura": 78,
-      "coxa": 59,
-      "braco": 37
-    },
-    "observacao": "Peito: 102"
-  }
-]
   ]
 }
